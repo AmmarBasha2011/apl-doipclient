@@ -2,7 +2,7 @@
   "name": "doipclient",
   "package": "doipclient",
   "version": "1.0.0",
-  "title": "مكتبة doipclient — مكتبة doipclient للغة APL للغة APL",
+  "title": "مكتبة doipclient للغة APL",
   "description": "مكتبة doipclient للغة APL. كلمات عربية للغة APL تلف حزمة doipclient.",
   "entry": "doipclient_funcs.py",
   "license": "PSF-2.0",
