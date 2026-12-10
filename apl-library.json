@@ -1,20 +1,20 @@
 {
-  "name": "doipclient",
-  "package": "doipclient",
-  "version": "1.0.0",
-  "title": "مكتبة doipclient للغة APL",
-  "description": "مكتبة doipclient للغة APL. كلمات عربية للغة APL تلف حزمة doipclient.",
-  "entry": "doipclient_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "doipclient"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "doipclient"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-doipclient"
+ "name": "doipclient",
+ "package": "doipclient",
+ "version": "1.0.0",
+ "title": "مكتبة doipclient للغة APL",
+ "description": "تشخيص المركبات عبر IP بأسماء عربية: تحليل الرسائل وإدخال البايتات.",
+ "entry": "doipclient_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "doipclient"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "doipclient"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-doipclient"
 }
